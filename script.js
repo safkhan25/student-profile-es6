@@ -23,7 +23,7 @@ const generateProfile = () => {
     and continuously improving my technical skills.
 
     My goal is to become a professional software engineer
-    and contribute to innovative technology solutions.
+    and contribute to innovative technology solutions. 
     `;
 };
 
